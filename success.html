@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Success</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .success-container {
+      max-width: 500px;
+      background-color:  skyblue;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      animation: fadeIn 1s ease-in-out;
+      font-style: oblique;
+    }
+
+    /* CHECK ICON */
+    .checkmark {
+      font-size: 60px;
+      color:  #93E9BE ;
+      margin-bottom: 15px;
+      animation: pop 0.5s ease;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .info {
+      margin: 20px 0;
+      text-align: left;
+    }
+
+    .info p {
+      margin: 10px 0;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: GRAY;
+      color: black;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: burlywood;
+      transform: scale(1.05);
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pop {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="success-container">
+    
+    <div class="checkmark">✔</div>
+
+    <h1>Success!</h1>
+    <p>Thank you for sending your info, God bless.
+   
+    <br> <br>
+    <div class="info">
+      <p><strong>Name:</strong> <span id="displayName"></span></p>
+      <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+      <p><strong>Message:</strong> <span id="displayMessage"></span></p>
+    </div>
+     
+     </p> <br>
+    <p> Psalm 34:18 — The Lord is close to the brokenhearted and saves those who are crushed in spirit. There are moments when life feels too heavy — when your heart aches and your prayers feel like no one hears them. But even then, God is closer than you think. He's right there in your pain, ready to bring you peace.</p>
+
+    <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+  </div>
+
+  <script>
+    document.getElementById("displayName").textContent = localStorage.getItem("name");
+    document.getElementById("displayEmail").textContent = localStorage.getItem("email");
+    document.getElementById("displayMessage").textContent = localStorage.getItem("message");
+  </script>
+
+</body>
+</html>

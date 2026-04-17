@@ -1,0 +1,134 @@
+ /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 45px;
+  background-color: #A7C7E7;
+  width: 100%; }
+
+nav a {
+  color: black;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  gap: 100px;
+  font-size: larger;
+}
+
+.hero-section .text {
+  flex: 1;
+}
+
+.hero-section img {
+  width: 280px;
+  border-radius: 50%;
+}
+
+/* ABOUT SECTION */
+#about {
+  background-color: white;
+  padding: 60px 80px;
+  text-align: center;
+}
+
+#about h2 {
+  margin-bottom: 20px;
+}
+
+#about p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* SKILLS SECTION */
+#skills {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+#skills table {
+  margin-top: 20px;
+}
+
+/* TABLE STYLE */
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 60%;
+}
+
+table, th, td {
+  border: 1px solid #333;
+  padding: 12px;
+}
+
+th {
+  background-color: #96CAF7;
+  color: black;
+}
+
+/* CONTACT SECTION */
+#contact {
+  background-color: white;
+  padding: 60px 80px;
+  text-align: center;
+  
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin: 20px auto;
+}
+
+form input,
+form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid;
+}
+
+button {
+  padding: 12px;
+  background-color:  #96CAF7;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+footer {
+  border-top: 2px solid #96CAF7;
+  text-align: center;
+}
